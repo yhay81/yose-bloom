@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /b/
+Disallow: /r/
+
+Sitemap: https://yose-bloom.yusuke8h.workers.dev/sitemap.xml
