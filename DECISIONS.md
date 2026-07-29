@@ -29,3 +29,10 @@
 - Decision: 花、茎、包み紙、リボン、メッセージカードをHTML/CSSで描き、見出しを32px以下に保つ
 - Reason: サービスの用途を説明文ではなく操作対象そのものから伝え、テーマ変更と投稿数を即時に視覚へ反映できる
 - Trade-off: 写実的な花の種類より、軽さ、可変性、アクセシビリティを優先する
+
+## 2026-07-29: publish from yhay81.com
+
+- Decision: 正規URLを`https://yose-bloom.yhay81.com`とし、WranglerのCustom Domain設定を配信構成の正本にする
+- Reason: 個人プロジェクトの公開面を`yhay81.com`へ統一し、検索、共有、将来の運営移管で変わらないサービス識別子を持たせる
+- Compatibility: 旧`workers.dev`で作られた花束の秘密URLは最長35日有効なため、旧入口は2026-09-02まで残す。正規URL、OG、サイトマップ、IndexNow、Tool Shelfは即日新URLへ切り替える
+- Follow-up: 期限後に有効な旧URLが残っていないことを確認し、`workers_dev`を`false`にする
