@@ -3,4 +3,4 @@ Allow: /
 Disallow: /b/
 Disallow: /r/
 
-Sitemap: https://yose-bloom.yusuke8h.workers.dev/sitemap.xml
+Sitemap: https://yose-bloom.yhay81.com/sitemap.xml

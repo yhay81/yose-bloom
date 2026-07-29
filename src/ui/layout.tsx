@@ -75,7 +75,7 @@ export function Layout({
         <footer>
           <span>© 2026 {product.name}</span>
           <nav aria-label="フッター">
-            <a href="https://tool-shelf.yusuke8h.workers.dev">ほかのツール</a>
+            <a href="https://tools.yhay81.com">ほかのツール</a>
             <a href="/privacy">プライバシー</a>
             <a href="https://github.com/yhay81/yose-bloom">GitHub</a>
           </nav>

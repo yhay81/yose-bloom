@@ -2,9 +2,9 @@
 
 みんなの短いメッセージを一輪ずつ集め、非公開の花束として贈る日本語のオンライン寄せ書きです。
 
-- サービス: <https://yose-bloom.yusuke8h.workers.dev>
-- 使い方: <https://yose-bloom.yusuke8h.workers.dev/guide>
-- プライバシー: <https://yose-bloom.yusuke8h.workers.dev/privacy>
+- サービス: <https://yose-bloom.yhay81.com>
+- 使い方: <https://yose-bloom.yhay81.com/guide>
+- プライバシー: <https://yose-bloom.yhay81.com/privacy>
 - 運営: [yhay81](https://github.com/yhay81)
 
 ## Product boundary
@@ -34,6 +34,8 @@ npm audit --audit-level=high
 ```
 
 ## Deployment
+
+本番の正規URLは`https://yose-bloom.yhay81.com`です。初回公開時に共有された35日有効の秘密URLを壊さないため、旧`workers.dev`入口は2026-09-02まで互換用に残します。新しい共有URLと検索向けURLは正規URLだけを使います。
 
 ```powershell
 npx wrangler d1 migrations apply yose-bloom --remote
